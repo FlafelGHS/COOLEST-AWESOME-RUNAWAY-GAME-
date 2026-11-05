@@ -148,12 +148,7 @@ while running:
 
                         t = min(t + 0.01, 1)
 
-                        baby.x, baby.y = quadratic_bezier(
-                            (600, 280),
-                            (300, 140),
-                            (endx, endy),
-                            t
-                        )
+                        baby.x, baby.y = quadratic_bezier((600, 280),(300, 140),(endx, endy),t)
 
 
 
