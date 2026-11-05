@@ -193,17 +193,10 @@ while running:
                         time.sleep(0.5)
                         subtext = subfont.render(f"You were bitten by la spider", True, (130, 0, 0))
                         screen.blit(subtext, (250, 350))
-
-
-
-
-
                 else:
                     parry_t = min(parry_t + 0.02, 1)
 
-                    baby.x, baby.y = quadratic_bezier(
-                        (baby.x, baby.y), (450, 140), (600, 280), parry_t
-                    )
+                    baby.x, baby.y = quadratic_bezier((baby.x, baby.y), (450, 140), (600, 280), parry_t)
                 if parry_t == 1:
                     if not end_function:
                         king_spider_health -= 30
